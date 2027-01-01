@@ -1,6 +1,6 @@
 langchain
-langchain-grok
-langchain-checkpoint-sqlite
+langchain-groq
+langgraph-checkpoint-sqlite
 pandas
 duckdb
 python-dotenv
