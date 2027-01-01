@@ -21,4 +21,8 @@ print("sql connection working")
 
 print("Target rows:", len(pd.read_excel("data/excel/targets_2018.xlsx", sheet_name="Monthly_Targets")))
 
+print("reviews:", len(pd.read_csv("data/csv/order_reviews.csv")))
 
+
+
+print('DuckDB check :', duckdb.sql("SELECT 1+1").fetchall())
