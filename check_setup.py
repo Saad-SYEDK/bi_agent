@@ -24,5 +24,9 @@ print("Target rows:", len(pd.read_excel("data/excel/targets_2018.xlsx", sheet_na
 print("reviews:", len(pd.read_csv("data/csv/order_reviews.csv")))
 
 
-
 print('DuckDB check :', duckdb.sql("SELECT 1+1").fetchall())
+
+# lets check groq llm
+
+llm = ChatGroq(model="openai/gpt-oss-120b")
+print("LLM response:", llm.invoke("Say 'hi' ").content)
