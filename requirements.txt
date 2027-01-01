@@ -1,8 +1,8 @@
-openpyxl
+langchain
+langchain-grok
+langchain-checkpoint-sqlite
 pandas
 duckdb
 python-dotenv
 streamlit
-langchain
-langchain-groq
-langgraph-checkpoint-sqlite
+openpyxl
